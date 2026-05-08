@@ -29,7 +29,7 @@
     },
     "dependencies": {
         "@tailwindcss/postcss": "^4.2.4",
-        "next": "15.3.1",
+        "next": "^15.5.18",
         "phaser": "4.0.0",
         "postcss": "^8.5.14",
         "react": "19.0.0",
@@ -40,6 +40,7 @@
         "@types/node": "^20",
         "@types/react": "^19",
         "@types/react-dom": "^19",
+        "eslint": "^10.3.0",
         "typescript": "^5"
     }
 }
